@@ -1,0 +1,4 @@
+[23-Feb-2023 00:29:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/ftpdemo/public_html/amortez/wp-content/themes/amortez/index.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/ftpdemo/public_html/amortez/wp-content/themes/amortez/index.php on line 10
